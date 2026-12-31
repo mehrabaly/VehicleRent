@@ -1,0 +1,14 @@
+project_id = "vehiclerent"
+[api]
+enabled = true
+schemas = ["public", "graphql_public"]
+[auth]
+enabled = true
+site_url = "http://localhost:5173/"
+additional_redirect_urls = ["http://localhost:4173/", "https://mehrabaly.github.io/VehicleRent/"]
+[auth.email]
+enabled = true
+enable_confirmations = true
+[functions.invite-staff]
+# Handler validates the caller with Auth and checks the database role.
+verify_jwt = false
